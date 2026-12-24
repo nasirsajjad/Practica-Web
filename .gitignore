@@ -1,0 +1,12 @@
+frontend/public/monaco/
+.qa-web/
+node_modules/
+.next/
+.next-local/
+dist/
+.env*
+!.env.example
+.data/
+test-results/
+*.log
+*.tsbuildinfo

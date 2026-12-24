@@ -1,0 +1,758 @@
+{
+  "info": {
+    "name": "Practica",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "origin",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "email",
+      "value": ""
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "id",
+      "value": ""
+    },
+    {
+      "key": "taskId",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "newPassword",
+      "value": ""
+    },
+    {
+      "key": "deviceId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "GET catalog",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/catalog",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET me",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/me",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET records",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/records",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET records/{{id}}",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/records/{{id}}",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET file/{{id}}",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/file/{{id}}",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET admin/users",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/users",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET admin/questions",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/questions",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET admin/analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/analytics",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET admin/logs",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/logs",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POST register",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/register",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\",\"name\":\"Test User\",\"field\":\"Computer Science\",\"level\":\"Junior\",\"background\":\"Student\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST login",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/login",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST logout",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/logout",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST refresh",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/refresh",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST logout-all",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/logout-all",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST forgot",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/forgot",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"{{email}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST reset",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/reset",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"token\":\"{{token}}\",\"password\":\"{{newPassword}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST verify",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/verify",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"token\":\"{{token}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST resend",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/resend",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST profile",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/profile",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Example User\",\"background\":\"Student\",\"field\":\"Computer Science\",\"level\":\"Senior\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST password",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/password",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"current\":\"{{password}}\",\"password\":\"{{newPassword}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST records",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/records",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"kind\":\"notes\",\"title\":\"Revision\",\"text\":\"Index plans\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if(pm.response.code===200)pm.collectionVariables.set('id',pm.response.json()._id)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST interviews",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/interviews",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"field\":\"Computer Science\",\"subject\":\"Database Systems\",\"count\":5,\"minutes\":15}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if(pm.response.code===200)pm.collectionVariables.set('id',pm.response.json()._id)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST mock",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/mock",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if(pm.response.code===200)pm.collectionVariables.set('id',pm.response.json()._id)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST tasks",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/tasks",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"task\":\"{{taskId}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if(pm.response.code===200)pm.collectionVariables.set('id',pm.response.json()._id)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST action/{{id}}",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/action/{{id}}",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\":\"answer\",\"text\":\"My answer\",\"index\":0}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST upload",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/upload",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": ""
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if(pm.response.code===200)pm.collectionVariables.set('id',pm.response.json()._id)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST run",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/run",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"language\":\"JavaScript\",\"input\":\"3 -5 4 2\",\"text\":\"console.log(6)\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST admin/imports",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/admin/imports",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST admin/questions",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/admin/questions",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Which index would you compare?\",\"field\":\"Computer Science\",\"published\":false}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE records/{{id}}",
+      "request": {
+        "method": "DELETE",
+        "url": "{{origin}}/api/records/{{id}}",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET session",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/session"
+      }
+    },
+    {
+      "name": "GET admin/tasks",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/tasks"
+      }
+    },
+    {
+      "name": "GET admin/cards",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/cards"
+      }
+    },
+    {
+      "name": "GET admin/mock",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/mock"
+      }
+    },
+    {
+      "name": "GET admin/sources",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/sources"
+      }
+    },
+    {
+      "name": "GET admin/fields",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/admin/fields"
+      }
+    },
+    {
+      "name": "GET devices",
+      "request": {
+        "method": "GET",
+        "url": "{{origin}}/api/devices",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DELETE devices/{{deviceId}}",
+      "request": {
+        "method": "DELETE",
+        "url": "{{origin}}/api/devices/{{deviceId}}",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POST preferences",
+      "request": {
+        "method": "POST",
+        "url": "{{origin}}/api/preferences",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "{{origin}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"language\":\"Urdu\",\"mode\":\"Voice\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
